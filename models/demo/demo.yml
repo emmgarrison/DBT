@@ -16,9 +16,20 @@ models:
         data_tests:
           - salary_check
 
+  # - name: customer
+  #   description: "DBT Model for the customer table"  
+  # - name: customer_vw
+  #   description: "DBT Model for the customer view"
+  - name: sales
+    description: "DBT model for the sales table"    
 sources:
   - name: employee
     database: DBT_DB
     schema: PUBLIC
     tables:
-    - name: EMPLOYEE_RAW
+      - name: EMPLOYEE_RAW
+  - name: sales
+    database: DBT_DB
+    schema: PUBLIC
+    tables:
+      - name: SALES_SRC
